@@ -1,0 +1,9 @@
+﻿namespace Ejercicio08Jazmin;
+
+public partial class NewPage1 : abbedPage
+{
+	public NewPage1()
+	{
+		InitializeComponent();
+	}
+}
